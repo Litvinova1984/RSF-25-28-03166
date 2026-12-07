@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="841.68pt" height="595.44pt" viewBox="0 0 841.68 595.44" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-06T09:20:50.102776</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 595.44 
+L 841.68 595.44 
+L 841.68 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="patch_2">
+   <path d="M 49.65912 284.62032 
+L 278.59608 284.62032 
+Q 288.69624 284.62032 288.69624 277.47504 
+L 288.69624 136.35576 
+Q 288.69624 129.21048 278.59608 129.21048 
+L 49.65912 129.21048 
+Q 39.55896 129.21048 39.55896 136.35576 
+L 39.55896 277.47504 
+Q 39.55896 284.62032 49.65912 284.62032 
+z
+" style="fill: #f5f8fa; stroke: #e2e8f0; stroke-width: 0.8; stroke-linejoin: miter"/>
+  </g>
+  <g id="patch_3">
+   <path d="M 306.37152 284.62032 
+L 535.30848 284.62032 
+Q 545.40864 284.62032 545.40864 277.47504 
+L 545.40864 136.35576 
+Q 545.40864 129.21048 535.30848 129.21048 
+L 306.37152 129.21048 
+Q 296.27136 129.21048 296.27136 136.35576 
+L 296.27136 277.47504 
+Q 296.27136 284.62032 306.37152 284.62032 
+z
+" style="fill: #f5f8fa; stroke: #e2e8f0; stroke-width: 0.8; stroke-linejoin: miter"/>
+  </g>
+  <g id="patch_4">
+   <path d="M 563.08392 284.62032 
+L 792.02088 284.62032 
+Q 802.12104 284.62032 802.12104 277.47504 
+L 802.12104 136.35576 
+Q 802.12104 129.21048 792.02088 129.21048 
+L 563.08392 129.21048 
+Q 552.98376 129.21048 552.98376 136.35576 
+L 552.98376 277.47504 
+Q 552.98376 284.62032 563.08392 284.62032 
+z
+" style="fill: #f5f8fa; stroke: #e2e8f0; stroke-width: 0.8; stroke-linejoin: miter"/>
+  </g>
+  <g id="patch_5">
+   <path d="M 49.65912 463.25232 
+L 278.59608 463.25232 
+Q 288.69624 463.25232 288.69624 456.10704 
+L 288.69624 314.98776 
+Q 288.69624 307.84248 278.59608 307.84248 
+L 49.65912 307.84248 
+Q 39.55896 307.84248 39.55896 314.98776 
+L 39.55896 456.10704 
+Q 39.55896 463.25232 49.65912 463.25232 
+z
+" style="fill: #f5f8fa; stroke: #e2e8f0; stroke-width: 0.8; stroke-linejoin: miter"/>
+  </g>
+  <g id="patch_6">
+   <path d="M 306.37152 463.25232 
+L 535.30848 463.25232 
+Q 545.40864 463.25232 545.40864 456.10704 
+L 545.40864 314.98776 
+Q 545.40864 307.84248 535.30848 307.84248 
+L 306.37152 307.84248 
+Q 296.27136 307.84248 296.27136 314.98776 
+L 296.27136 456.10704 
+Q 296.27136 463.25232 306.37152 463.25232 
+z
+" style="fill: #f5f8fa; stroke: #e2e8f0; stroke-width: 0.8; stroke-linejoin: miter"/>
+  </g>
+  <g id="patch_7">
+   <path d="M 563.08392 463.25232 
+L 792.02088 463.25232 
+Q 802.12104 463.25232 802.12104 456.10704 
+L 802.12104 314.98776 
+Q 802.12104 307.84248 792.02088 307.84248 
+L 563.08392 307.84248 
+Q 552.98376 307.84248 552.98376 314.98776 
+L 552.98376 456.10704 
+Q 552.98376 463.25232 563.08392 463.25232 
+z
+" style="fill: #f5f8fa; stroke: #e2e8f0; stroke-width: 0.8; stroke-linejoin: miter"/>
+  </g>
+  <g id="line2d_1">
+   <path d="M 46.2924 32.15376 
+L 795.3876 32.15376 
+" style="fill: none; stroke: #187c83; stroke-width: 2.5; stroke-linecap: square"/>
+  </g>
+  <g id="line2d_2">
+   <path d="M 46.2924 556.7364 
+L 795.3876 556.7364 
+" style="fill: none; stroke: #e2e8f0; stroke-linecap: square"/>
+  </g>
+  <g id="text_1">
+   <text style="font-weight: 700; font-size: 9.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #64748b" x="46.2924" y="20.8404" transform="rotate(-0 46.2924 20.8404)">РНФ 25-28-03166  /  HUMAN–AI TEXT PERCEPTION  /  2026</text>
+  </g>
+  <g id="text_2">
+   <text style="font-weight: 700; font-size: 23px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #14263b" x="46.2924" y="64.30752" transform="rotate(-0 46.2924 64.30752)">Архитектура научных исследований</text>
+  </g>
+  <g id="text_3">
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #64748b" x="46.2924" y="93.48408" transform="rotate(-0 46.2924 93.48408)">Первый год: единый инструментарий для анализа происхождения, языковой организации и восприятия текста.</text>
+  </g>
+  <g id="text_4">
+   <text style="font-size: 8.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #64748b" x="46.2924" y="570.43152" transform="rotate(-0 46.2924 570.43152)">Источники: отчёт РНФ, пп. 1.3–1.4; согласованные материалы исследований A и B.</text>
+  </g>
+  <g id="text_5">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #64748b" x="795.3876" y="570.43152" transform="rotate(-0 795.3876 570.43152)">01 / 07</text>
+  </g>
+  <g id="text_6">
+   <text style="font-weight: 700; font-size: 28px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #187c83" x="60.60096" y="181.448985" transform="rotate(-0 60.60096 181.448985)">5</text>
+  </g>
+  <g id="text_7">
+   <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #14263b" x="60.60096" y="206.804205" transform="rotate(-0 60.60096 206.804205)">Текстовых массивов</text>
+  </g>
+  <g id="text_8">
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #64748b" transform="translate(60.60096 248.92573)">Описание изображений, экспертные</text>
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #64748b" transform="translate(60.60096 261.104792)">публикации, эссе</text>
+  </g>
+  <g id="text_9">
+   <text style="font-weight: 700; font-size: 28px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #396d9d" x="317.31336" y="181.448985" transform="rotate(-0 317.31336 181.448985)">578</text>
+  </g>
+  <g id="text_10">
+   <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #14263b" x="317.31336" y="206.804205" transform="rotate(-0 317.31336 206.804205)">Анкет в исследованиях A и B</text>
+  </g>
+  <g id="text_11">
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #64748b" transform="translate(317.31336 248.92573)">275 (A) + 303 (B) после контроля</text>
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #64748b" transform="translate(317.31336 261.104792)">качества; без экспертной выборки</text>
+  </g>
+  <g id="text_12">
+   <text style="font-weight: 700; font-size: 28px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #7666a3" x="574.02576" y="181.448985" transform="rotate(-0 574.02576 181.448985)">46 + 12</text>
+  </g>
+  <g id="text_13">
+   <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #14263b" x="574.02576" y="207.19608" transform="rotate(-0 574.02576 207.19608)">Объективных признаков</text>
+  </g>
+  <g id="text_14">
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #64748b" transform="translate(574.02576 249.147136)">Семантические и стилометрические</text>
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #64748b" transform="translate(574.02576 261.104792)">характеристики</text>
+  </g>
+  <g id="text_15">
+   <text style="font-weight: 700; font-size: 28px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #187c83" x="60.60096" y="360.080985" transform="rotate(-0 60.60096 360.080985)">4 843</text>
+  </g>
+  <g id="text_16">
+   <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #14263b" x="60.60096" y="385.436205" transform="rotate(-0 60.60096 385.436205)">Оценочных профиля</text>
+  </g>
+  <g id="text_17">
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #64748b" transform="translate(60.60096 427.779136)">3 025 (A) + 1 818 (B)</text>
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #64748b" transform="translate(60.60096 439.736792)">«респондент × текст»</text>
+  </g>
+  <g id="text_18">
+   <text style="font-weight: 700; font-size: 28px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #396d9d" x="317.31336" y="360.080985" transform="rotate(-0 317.31336 360.080985)">13 / 6</text>
+  </g>
+  <g id="text_19">
+   <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #14263b" x="317.31336" y="385.436205" transform="rotate(-0 317.31336 385.436205)">Шкалы и формы</text>
+  </g>
+  <g id="text_20">
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #64748b" transform="translate(317.31336 427.779136)">13 характеристик восприятия (A);</text>
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #64748b" transform="translate(317.31336 439.736792)">6 вариантов анкеты (B)</text>
+  </g>
+  <g id="text_21">
+   <text style="font-weight: 700; font-size: 28px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #7666a3" x="574.02576" y="360.080985" transform="rotate(-0 574.02576 360.080985)">3 + 3</text>
+  </g>
+  <g id="text_22">
+   <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #14263b" x="574.02576" y="385.436205" transform="rotate(-0 574.02576 385.436205)">Модели</text>
+  </g>
+  <g id="text_23">
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #64748b" transform="translate(574.02576 427.779136)">3 модели фактического происхождения;</text>
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #64748b" transform="translate(574.02576 439.736792)">3 модели читательских суждений</text>
+  </g>
+  <g id="text_24">
+   <text style="font-weight: 700; font-size: 11.1px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #14263b" x="46.2924" y="514.92075" transform="rotate(-0 46.2924 514.92075)">Результат: общая методология, экспериментальный дизайн, анкеты, протоколы генерации и R-инструментарий.</text>
+  </g>
+ </g>
+</svg>

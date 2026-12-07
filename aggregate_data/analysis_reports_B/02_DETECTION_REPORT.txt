@@ -1,0 +1,114 @@
+STUDY B: DETECTION WITHOUT LABELS AND SUBJECTIVE CUES
+Input: prepared_all.rds
+Input MD5: ae74ea32b695c2769b833f9da06af857
+Sample: completed consenting responses passing the attention check; no age-based exclusions.
+The age-inclusive analysis differs from the initial 18+ recruitment protocol; QC flags are retained.
+Original respondents: 306
+Attention check failures (excluded): 3
+Participants: 303
+All retained profiles: 1818
+Unlabeled profiles: 606
+Labeled profiles: 1212
+Unique unlabeled stimuli: 6
+Correct decisions: 340 / 606
+
+CONFUSION MATRIX (rows actual origin; columns judged origin)
+ actual_origin judged_HUMAN judged_AI   n
+         HUMAN          206        97 303
+            AI          169       134 303
+
+DETECTION METRICS (proportions, not percentages)
+            metric estimate lower_95 upper_95 n_participants
+          accuracy  0.56106  0.51650  0.60396            303
+ human_specificity  0.67987  0.62706  0.72946            303
+    ai_sensitivity  0.44224  0.38614  0.49835            303
+    ai_attribution  0.38119  0.34983  0.41254            303
+95% percentile bootstrap CIs: 5000 resamples of respondents within each form; fixed stimuli.
+
+PER-STIMULUS DESCRIPTIVE STATISTICS
+ stimulus_id actual_origin prompt_variant   n n_correct accuracy n_judged_AI
+      RP02-A            AI         AUTHOR 100        48  0.48000          48
+      RP03-A            AI         AUTHOR 102        40  0.39216          40
+      RP04-B            AI          BASIC 101        46  0.45545          46
+      RP02-H         HUMAN           <NA> 102        66  0.64706          36
+      RP03-H         HUMAN           <NA> 101        68  0.67327          33
+      RP04-H         HUMAN           <NA> 100        72  0.72000          28
+ ai_attribution mean_confidence median_confidence
+        0.48000          4.9700                 5
+        0.39216          4.8333                 5
+        0.45545          5.0396                 5
+        0.35294          4.8922                 5
+        0.32673          4.9604                 5
+        0.28000          4.9200                 5
+
+CONFIDENCE BY CORRECTNESS (1-7)
+ correct   n   mean median
+       0 266 4.9549      5
+       1 340 4.9206      5
+
+SELF-REPORTED ATTRIBUTION BASIS
+     basis   n proportion n_correct accuracy mean_confidence
+ INTUITION 318   0.524752       168  0.52830          4.8208
+      BOTH 243   0.400990       141  0.58025          5.0288
+      CUES  45   0.074257        31  0.68889          5.2444
+
+SUBJECTIVE CUES (multiple selection, only BOTH/CUES branches)
+Valid branch decisions: 288 / 606
+ judged_origin                   cue n_selected denominator proportion
+           ALL  cue_individual_voice        120         288   0.416667
+           ALL           cue_linkers         98         288   0.340278
+           ALL         cue_structure         76         288   0.263889
+           ALL      cue_neutral_tone         67         288   0.232639
+           ALL      cue_generalities         64         288   0.222222
+           ALL cue_little_experience         64         288   0.222222
+           ALL cue_unnatural_wording         52         288   0.180556
+           ALL        cue_repetition         50         288   0.173611
+           ALL    cue_other_reported         29         288   0.100694
+           ALL    cue_factual_errors         20         288   0.069444
+         HUMAN  cue_individual_voice        113         147   0.768707
+         HUMAN    cue_other_reported         23         147   0.156463
+         HUMAN        cue_repetition         22         147   0.149660
+         HUMAN           cue_linkers         17         147   0.115646
+         HUMAN      cue_generalities         15         147   0.102041
+         HUMAN         cue_structure         14         147   0.095238
+         HUMAN cue_little_experience         11         147   0.074830
+         HUMAN      cue_neutral_tone         10         147   0.068027
+         HUMAN    cue_factual_errors          9         147   0.061224
+         HUMAN cue_unnatural_wording          8         147   0.054422
+            AI           cue_linkers         81         141   0.574468
+            AI         cue_structure         62         141   0.439716
+            AI      cue_neutral_tone         57         141   0.404255
+            AI cue_little_experience         53         141   0.375887
+            AI      cue_generalities         49         141   0.347518
+            AI cue_unnatural_wording         44         141   0.312057
+            AI        cue_repetition         28         141   0.198582
+            AI    cue_factual_errors         11         141   0.078014
+            AI  cue_individual_voice          7         141   0.049645
+            AI    cue_other_reported          6         141   0.042553
+
+Cue groups use judged origin, not actual origin. Other: count only, no individual free text exported.
+This analysis does not estimate label or prompt effects, nor infer actual cognitive strategies.
+Descriptive cue and confidence comparisons only; no significance tests across cue subgroups.
+
+R version 4.6.2 (2026-10-29)
+Platform: aarch64-apple-darwin23
+Running under: macOS Tahoe 26.3
+
+Matrix products: default
+BLAS:   /System/Library/Frameworks/Accelerate.framework/Versions/A/Frameworks/vecLib.framework/Versions/A/libBLAS.dylib 
+LAPACK: /Library/Frameworks/R.framework/Versions/4.6/Resources/lib/libRlapack.dylib;  LAPACK version 3.12.1
+
+locale:
+[1] en_US.UTF-8/en_US.UTF-8/en_US.UTF-8/C/en_US.UTF-8/en_US.UTF-8
+
+time zone: Europe/Moscow
+tzcode source: internal
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+ [1] compiler_4.6.2   magrittr_2.0.5   cli_3.6.6        tools_4.6.2     
+ [5] pillar_1.11.1    glue_1.8.1       tibble_3.3.1     cellranger_1.1.0
+ [9] vctrs_0.7.3      readxl_1.6.0     lifecycle_1.0.5  pkgconfig_2.0.3 
+[13] rlang_1.3.0     

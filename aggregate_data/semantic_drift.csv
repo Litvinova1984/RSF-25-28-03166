@@ -1,0 +1,7 @@
+measure,value,unit
+SomatProprioception,-0.51,paired Cohen dz
+SomatTexture,-0.3,paired Cohen dz
+CognitionAbstract,0.31,paired Cohen dz
+effect_size_spearman,0.43,rho
+direction_agreement,58,percent
+human_ai_PC1,0.175,R2

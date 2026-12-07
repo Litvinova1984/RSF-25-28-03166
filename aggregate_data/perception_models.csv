@@ -1,0 +1,8 @@
+outcome,predictor,OR,lower95,upper95
+perceived_AI,template,2.753,2.332,3.251
+perceived_AI,overexplanation,1.627,1.386,1.908
+perceived_AI,generality,1.231,1.073,1.412
+perceived_AI,personal_experience,0.707,0.598,0.835
+perceived_AI,situation_imaginability,0.669,0.56,0.799
+perceived_AI,author_conviction,0.635,0.547,0.738
+perceived_AI,author_imaginability,0.549,0.465,0.648

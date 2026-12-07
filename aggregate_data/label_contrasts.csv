@@ -1,0 +1,5 @@
+endpoint,human_label_percent,AI_label_percent,difference_pp,lower95_pp,upper95_pp,q
+agreement,84.657,77.703,-6.954,-10.8162,-3.0919,0.0004602
+perceived_invention,21.094,32.41,11.316,6.8799,15.7516,1.8505e-06
+reliance,64.179,52.778,-11.401,-16.0855,-6.7156,3.5493e-06
+sharing,71.002,58.48,-12.522,-16.927,-8.1174,2.0628e-07

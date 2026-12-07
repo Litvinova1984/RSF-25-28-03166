@@ -1,0 +1,281 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="841.68pt" height="595.44pt" viewBox="0 0 841.68 595.44" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-06T09:20:50.601695</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 595.44 
+L 841.68 595.44 
+L 841.68 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 168.336 387.036 
+L 555.5088 387.036 
+L 555.5088 148.86 
+L 168.336 148.86 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 185.1696 387.036 
+L 185.1696 148.86 
+" clip-path="url(#p4da45070ee)" style="fill: none; stroke: #e2e8f0; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2">
+      <defs>
+       <path id="m8c86cbf06e" d="M 0 0 
+L 0 3.5 
+" style="stroke: #475569; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m8c86cbf06e" x="185.1696" y="387.036" style="fill: #475569; stroke: #475569; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #475569" x="185.1696" y="402.394281" transform="rotate(-0 185.1696 402.394281)">−0.6</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 252.504 387.036 
+L 252.504 148.86 
+" clip-path="url(#p4da45070ee)" style="fill: none; stroke: #e2e8f0; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m8c86cbf06e" x="252.504" y="387.036" style="fill: #475569; stroke: #475569; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #475569" x="252.504" y="402.394281" transform="rotate(-0 252.504 402.394281)">−0.4</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 319.8384 387.036 
+L 319.8384 148.86 
+" clip-path="url(#p4da45070ee)" style="fill: none; stroke: #e2e8f0; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m8c86cbf06e" x="319.8384" y="387.036" style="fill: #475569; stroke: #475569; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #475569" x="319.8384" y="402.394281" transform="rotate(-0 319.8384 402.394281)">−0.2</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 387.1728 387.036 
+L 387.1728 148.86 
+" clip-path="url(#p4da45070ee)" style="fill: none; stroke: #e2e8f0; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m8c86cbf06e" x="387.1728" y="387.036" style="fill: #475569; stroke: #475569; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #475569" x="387.1728" y="402.394281" transform="rotate(-0 387.1728 402.394281)">0.0</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 454.5072 387.036 
+L 454.5072 148.86 
+" clip-path="url(#p4da45070ee)" style="fill: none; stroke: #e2e8f0; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#m8c86cbf06e" x="454.5072" y="387.036" style="fill: #475569; stroke: #475569; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #475569" x="454.5072" y="402.394281" transform="rotate(-0 454.5072 402.394281)">0.2</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_11">
+      <path d="M 521.8416 387.036 
+L 521.8416 148.86 
+" clip-path="url(#p4da45070ee)" style="fill: none; stroke: #e2e8f0; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#m8c86cbf06e" x="521.8416" y="387.036" style="fill: #475569; stroke: #475569; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #475569" x="521.8416" y="402.394281" transform="rotate(-0 521.8416 402.394281)">0.4</text>
+     </g>
+    </g>
+    <g id="text_7">
+     <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #334155" x="361.9224" y="417.040219" transform="rotate(-0 361.9224 417.040219)">Размер парного эффекта (Cohen’s dᶻ)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_13">
+      <defs>
+       <path id="mebe42b4e8e" d="M 0 0 
+L -3.5 0 
+" style="stroke: #475569; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#mebe42b4e8e" x="168.336" y="182.025922" style="fill: #475569; stroke: #475569; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #475569" x="161.336" y="186.205063" transform="rotate(-0 161.336 186.205063)">Проприоцепция</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#mebe42b4e8e" x="168.336" y="267.948" style="fill: #475569; stroke: #475569; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #475569" x="161.336" y="272.127141" transform="rotate(-0 161.336 272.127141)">Тактильная семантика</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_15">
+      <g>
+       <use xlink:href="#mebe42b4e8e" x="168.336" y="353.870078" style="fill: #475569; stroke: #475569; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #475569" x="161.336" y="358.14289" transform="rotate(-0 161.336 358.14289)">Абстрактное познание</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 387.1728 159.686182 
+L 215.47008 159.686182 
+L 215.47008 204.365662 
+L 387.1728 204.365662 
+z
+" clip-path="url(#p4da45070ee)" style="fill: #187c83"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 387.1728 245.60826 
+L 286.1712 245.60826 
+L 286.1712 290.28774 
+L 387.1728 290.28774 
+z
+" clip-path="url(#p4da45070ee)" style="fill: #187c83"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 387.1728 331.530338 
+L 491.54112 331.530338 
+L 491.54112 376.209818 
+L 387.1728 376.209818 
+z
+" clip-path="url(#p4da45070ee)" style="fill: #c15d46"/>
+   </g>
+   <g id="line2d_16">
+    <path d="M 387.1728 387.036 
+L 387.1728 148.86 
+" clip-path="url(#p4da45070ee)" style="fill: none; stroke: #64748b; stroke-linecap: square"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 168.336 387.036 
+L 168.336 148.86 
+" style="fill: none; stroke: #cbd5e1; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 168.336 387.036 
+L 555.5088 387.036 
+" style="fill: none; stroke: #cbd5e1; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #14263b" x="209.409984" y="185.061235" transform="rotate(-0 209.409984 185.061235)">-0.51</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #14263b" x="280.111104" y="270.983313" transform="rotate(-0 280.111104 270.983313)">-0.30</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #14263b" x="497.601216" y="356.90539" transform="rotate(-0 497.601216 356.90539)">+0.31</text>
+   </g>
+  </g>
+  <g id="line2d_17">
+   <path d="M 46.2924 32.15376 
+L 795.3876 32.15376 
+" style="fill: none; stroke: #187c83; stroke-width: 2.5; stroke-linecap: square"/>
+  </g>
+  <g id="line2d_18">
+   <path d="M 46.2924 556.7364 
+L 795.3876 556.7364 
+" style="fill: none; stroke: #e2e8f0; stroke-linecap: square"/>
+  </g>
+  <g id="text_14">
+   <text style="font-weight: 700; font-size: 9.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #64748b" x="46.2924" y="20.8404" transform="rotate(-0 46.2924 20.8404)">РНФ 25-28-03166  /  HUMAN–AI TEXT PERCEPTION  /  2026</text>
+  </g>
+  <g id="text_15">
+   <text style="font-weight: 700; font-size: 23px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #14263b" x="46.2924" y="64.30752" transform="rotate(-0 46.2924 64.30752)">Семантическая организация ИИ-текстов</text>
+  </g>
+  <g id="text_16">
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #64748b" x="46.2924" y="93.48408" transform="rotate(-0 46.2924 93.48408)">Semantic Domain Profiling: сопоставление генерации и обратного перевода через английский язык.</text>
+  </g>
+  <g id="text_17">
+   <text style="font-size: 8.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #64748b" x="46.2924" y="570.43152" transform="rotate(-0 46.2924 570.43152)">Источник: Litvinova et al., Semantic Drift Under LLM Mediation, Springer CCIS 3140 (авторская корректура), рис. 1–4.</text>
+  </g>
+  <g id="text_18">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #64748b" x="795.3876" y="570.43152" transform="rotate(-0 795.3876 570.43152)">02 / 07</text>
+  </g>
+  <g id="text_19">
+   <text style="font-weight: 700; font-size: 31px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #396d9d" x="597.5928" y="166.7232" transform="rotate(-0 597.5928 166.7232)">0,43</text>
+  </g>
+  <g id="text_20">
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #14263b" transform="translate(597.5928 191.43755)">ρ между размерами эффектов</text>
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #14263b" transform="translate(597.5928 205.4268)">генерации и перевода</text>
+  </g>
+  <g id="text_21">
+   <text style="font-weight: 700; font-size: 31px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #396d9d" x="597.5928" y="285.8112" transform="rotate(-0 597.5928 285.8112)">58%</text>
+  </g>
+  <g id="text_22">
+   <text style="font-size: 10.6px; font-family: 'DejaVu Sans'; fill: #14263b" transform="translate(597.5928 311.03425)">совпадений направлений</text>
+   <text style="font-size: 10.6px; font-family: 'DejaVu Sans'; fill: #14263b" transform="translate(597.5928 324.5148)">в изменившихся при переводе доменах</text>
+  </g>
+  <g id="text_23">
+   <text style="font-weight: 700; font-size: 23px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #7666a3" x="597.5928" y="404.8992" transform="rotate(-0 597.5928 404.8992)">R² = 0,175</text>
+  </g>
+  <g id="text_24">
+   <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #14263b" transform="translate(597.5928 427.272225)">Human/AI: первая компонента</text>
+   <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #14263b" transform="translate(597.5928 440.6256)">семантического пространства</text>
+  </g>
+  <g id="text_25">
+   <text style="font-weight: 700; font-size: 11.1px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #14263b" x="46.2924" y="508.96635" transform="rotate(-0 46.2924 508.96635)">Общие закономерности: ослабление ряда сенсомоторных доменов и усиление абстрактно-когнитивной семантики.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p4da45070ee">
+   <rect x="168.336" y="148.86" width="387.1728" height="238.176"/>
+  </clipPath>
+ </defs>
+</svg>

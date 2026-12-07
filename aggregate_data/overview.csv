@@ -1,0 +1,13 @@
+study,measure,value
+A,participants,275
+B,participants_retained,303
+A,profiles,3025
+B,profiles,1818
+A,perceptual_ratings,39325
+expert,texts,28
+B,essays,18
+semantic,features,46
+stylometry,features,12
+back_translation,pairs,244
+Hermitage,human_captions,1212
+Hermitage,AI_captions,101

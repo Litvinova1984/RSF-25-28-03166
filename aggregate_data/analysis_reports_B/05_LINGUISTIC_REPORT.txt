@@ -1,0 +1,353 @@
+STUDY B: BASIC VS AUTHOR — OBJECTIVE LINGUISTIC CHARACTERISTICS
+18 source CSV texts, 6 HUMAN / 6 BASIC / 6 AUTHOR; 3 reserve AI stimuli included.
+Only separate titles removed from 6 HUMAN texts, no AI headings removed.
+RP04-H opening question retained inside the body. Original bodies, not post-pilot revised survey versions.
+Fixed 46 CMD, 12 style and 3 lexical proxy features from Study A; same calibration controls.
+Primary comparison: 12 AI texts; HUMAN descriptive reference only.
+RP series are administrative; BASIC instructions identical. Differences by RP series descriptive.
+Two exploratory omnibus tests: RMS difference of means standardized on all 12 AI texts; exact 924 allocations; BH over 2 tests.
+Reference distribution assumes label exchangeability; generation not randomized, six texts per condition; no broad generalization or equivalence claim.
+Feature-level differences descriptive, ranked by absolute standardized difference (pooled 12-AI SD). No tests by individual feature.
+
+EXTRACTION QC:
+STEP 05: NOVEMBER LINGUISTIC EXTRACTION PASSED
+Study texts: 18 (6 HUMAN + 6 BASIC + 6 AUTHOR) | Semantic features: 46 | September style formulas: 12 | Additional lexical proxies: 3
+Frozen 2-text CMD QC max error: 1.66533454e-16
+Study embedding token coverage: median 0.9866 | min 0.9508
+text2map: 0.4.0
+UDPipe model: russian-syntagrus-ud-2.5-191206.udpipe
+UDPipe SHA256: 16894d425ee328ace668a9d2f7ea5ff945468247d146333e8688f9200fa114e2
+Embedding file: model.bin
+Embedding SHA256: 65acda8ceed1265e81f304fc2675c8b213d1b58dd9ac4c8d55c9e4fd5211da25
+Feature spec SHA256: 0d28f2fec715a85985d64df71c0c73d21082d413b0a13a6805f6a00a435186af
+
+TITLE REMOVAL AND CORPUS:
+ text_id doc_id set_id variant actual_origin presented_in_survey
+       1 RP01-H   RP01   HUMAN         Human                TRUE
+       2 RP01-B   RP01   BASIC            AI                TRUE
+       3 RP01-A   RP01  AUTHOR            AI                TRUE
+       4 RP02-H   RP02   HUMAN         Human                TRUE
+       5 RP02-B   RP02   BASIC            AI               FALSE
+       6 RP02-A   RP02  AUTHOR            AI                TRUE
+       7 RP03-H   RP03   HUMAN         Human                TRUE
+       8 RP03-B   RP03   BASIC            AI               FALSE
+       9 RP03-A   RP03  AUTHOR            AI                TRUE
+      10 RP04-H   RP04   HUMAN         Human                TRUE
+      11 RP04-B   RP04   BASIC            AI                TRUE
+      12 RP04-A   RP04  AUTHOR            AI               FALSE
+      13 RP05-H   RP05   HUMAN         Human                TRUE
+      14 RP05-B   RP05   BASIC            AI                TRUE
+      15 RP05-A   RP05  AUTHOR            AI                TRUE
+      16 RP06-H   RP06   HUMAN         Human                TRUE
+      17 RP06-B   RP06   BASIC            AI                TRUE
+      18 RP06-A   RP06  AUTHOR            AI                TRUE
+                       title_removed original_chars body_chars
+                      «Смысл жизни».           1512       1484
+                                               1430       1430
+                                               1663       1663
+                       «Смысл жизни»           1495       1481
+                                               1615       1615
+                                               1538       1538
+ Сочинение на тему: | «Смысл жизни».           1376       1341
+                                               1669       1669
+                                               1552       1552
+                  В чем смысл жизни?           1459       1440
+                                               1323       1323
+                                               1681       1681
+                         Смысл жизни           1189       1167
+                                               1622       1622
+                                               1548       1548
+                        Смысл жизни.           1048       1034
+                                               1462       1462
+                                               1520       1520
+
+EXPLORATORY GLOBAL COMPARISON:
+     family features rms_std_delta         p        q
+   SEMANTIC       46       1.11784 0.0021645 0.004329
+ STYLOMETRY       12       0.78237 0.0454545 0.045455
+
+LARGEST DESCRIPTIVE DIFFERENCES BY FAMILY:
+                          feature        family human_mean basic_mean
+                         AudNorms      SEMANTIC  -0.012657 -0.0069742
+                CognitionAbstract      SEMANTIC   0.179168  0.1678759
+                   CognitionImage      SEMANTIC  -0.198259 -0.1955332
+                      MotorBinder      SEMANTIC   0.104379  0.1401179
+                    CognitionLIWC      SEMANTIC   0.322529  0.3364679
+                    SpatialNumber      SEMANTIC   0.029071  0.0368957
+                     EmoSurprised      SEMANTIC   0.026440  0.0234953
+                 AttentionArousal      SEMANTIC  -0.063821 -0.0747023
+                  noun_verb_ratio    STYLOMETRY   2.596185  1.7281488
+                first_person_rate    STYLOMETRY   0.012033  0.0089894
+                         mattr_50    STYLOMETRY   0.872466  0.8948664
+                    word_len_mean    STYLOMETRY   5.793892  5.4455440
+                       log_tokens    STYLOMETRY   5.230648  5.4221783
+               function_word_rate    STYLOMETRY   0.217191  0.2450225
+            expressive_punct_rate    STYLOMETRY   0.636924  0.0000000
+                    punct_density    STYLOMETRY  20.063887 24.9243832
+ first_singular_possessive_per100 LEXICAL_PROXY   1.173743  0.4556495
+         generic_reference_per100 LEXICAL_PROXY   4.501600  3.2286207
+         discourse_linkers_per100 LEXICAL_PROXY   0.497983  0.7977784
+ author_mean mean_delta median_delta   min_delta   max_delta
+   0.0240712   0.031045    0.0301513  0.02312381  0.03723189
+   0.1198031  -0.048073   -0.0510085 -0.06630293 -0.02007123
+  -0.1503716   0.045162    0.0491240  0.01367242  0.05773662
+   0.1751552   0.035037    0.0329273  0.02240061  0.05224222
+   0.3053166  -0.031151   -0.0335031 -0.04936873 -0.00091356
+   0.0527031   0.015807    0.0190477  0.00014993  0.02832474
+  -0.0016441  -0.025139   -0.0207416 -0.05528009 -0.01235102
+  -0.0632324   0.011470    0.0128453  0.00246847  0.02078058
+   1.2810386  -0.447110   -0.4651786 -0.70731707 -0.21526535
+   0.0192605   0.010271    0.0074378  0.00067143  0.02463792
+   0.9150179   0.020152    0.0180863 -0.01124756  0.05277022
+   5.2619176  -0.183626   -0.1564522 -0.38212640  0.01081737
+   5.4935603   0.071382    0.0222693 -0.05085842  0.24489480
+   0.2598225   0.014800    0.0139491 -0.00878798  0.03729508
+   0.0636132   0.063613    0.0000000  0.00000000  0.38167939
+  25.3186908   0.394308    0.7962776 -1.66666667  2.05865440
+   1.9867650   1.531116    1.1848874  0.40061338  3.67840685
+   2.0626778  -1.165943   -1.1901727 -2.81759046  0.32585777
+   0.2793989  -0.518380   -0.6284510 -0.93896714  0.29672948
+ n_author_higher n_equal n_author_lower std_delta
+               6       0              0   1.82743
+               0       0              6  -1.80342
+               6       0              0   1.79140
+               6       0              0   1.71969
+               0       0              6  -1.66508
+               6       0              0   1.64206
+               0       0              6  -1.61824
+               6       0              0   1.61148
+               0       0              6  -1.54226
+               6       0              0   1.17640
+               4       0              2   0.96228
+               1       0              5  -0.90363
+               3       0              3   0.84937
+               4       0              2   0.65152
+               1       5              0   0.57735
+               4       0              2   0.35195
+               6       0              0   1.36375
+               1       0              5  -1.32081
+               1       0              5  -1.28356
+
+ALL FEATURE DESCRIPTIVES:
+                          feature        family  human_mean   basic_mean
+                         VisNorms      SEMANTIC -0.00809076  0.008530729
+                          VisLIWC      SEMANTIC  0.12490413  0.160181864
+                        VisIntens      SEMANTIC  0.04096059  0.040432934
+                         VisColor      SEMANTIC  0.01658465  0.035191512
+                          VisSize      SEMANTIC  0.07142656  0.068107405
+                        VisMotion      SEMANTIC  0.01080081 -0.003885285
+                          VisFace      SEMANTIC -0.03513644 -0.029538381
+                          VisBody      SEMANTIC  0.13391198  0.161956987
+                        GustNorms      SEMANTIC  0.02889994  0.043345834
+                        GustTaste      SEMANTIC -0.05899137 -0.074960296
+                         AudNorms      SEMANTIC -0.01265727 -0.006974235
+                          AudLIWC      SEMANTIC  0.12797250  0.162713536
+                        AudIntens      SEMANTIC -0.01269705 -0.026378499
+                       SomatNorms      SEMANTIC -0.04133095 -0.022235802
+                        SomatLIWC      SEMANTIC  0.08908410  0.119358007
+                     SomatSurface      SEMANTIC  0.00267686 -0.000504277
+              SomatProprioception      SEMANTIC  0.03984666  0.043019704
+                     SomatTexture      SEMANTIC -0.05367841 -0.044739004
+                 SomatNociception      SEMANTIC  0.13756816  0.161775839
+                       OlfacNorms      SEMANTIC -0.04347566 -0.034638987
+                      MotorBinder      SEMANTIC  0.10437907  0.140117883
+                    MotorPractice      SEMANTIC -0.13561431 -0.143544042
+                      SpatialProx      SEMANTIC  0.06193522  0.065593588
+                    SpatialUpDown      SEMANTIC  0.01275983  0.013754481
+                    SpatialNumber      SEMANTIC  0.02907149  0.036895658
+                     TemporalLIWC      SEMANTIC  0.16690057  0.198140606
+                     TempDuration      SEMANTIC  0.00734575  0.011121513
+                          TempAge      SEMANTIC  0.05778671  0.042525024
+                           Causal      SEMANTIC  0.27637994  0.292643115
+                       SocialSelf      SEMANTIC  0.20931748  0.226481805
+                       SocialLIWC      SEMANTIC  0.22926886  0.254996948
+                     SocialGender      SEMANTIC -0.04110211 -0.045107502
+                CognitionAbstract      SEMANTIC  0.17916764  0.167875858
+                   CognitionImage      SEMANTIC -0.19825884 -0.195533192
+                    CognitionLIWC      SEMANTIC  0.32252906  0.336467869
+                     EmoSentiment      SEMANTIC -0.07564331 -0.070793553
+                       EmoBenefit      SEMANTIC  0.03014378  0.034276184
+                      EmoPleasant      SEMANTIC  0.01801925  0.026741356
+                         EmoHappy      SEMANTIC  0.01843421  0.020923678
+                         EmoAngry      SEMANTIC -0.11569505 -0.143365188
+                       EmoDisgust      SEMANTIC -0.01331410 -0.023771583
+                          EmoFear      SEMANTIC  0.08506617  0.108384426
+                     EmoSurprised      SEMANTIC  0.02643962  0.023495274
+                            Drive      SEMANTIC -0.06141122 -0.073586187
+                       DriveNeeds      SEMANTIC  0.16091687  0.163930728
+                 AttentionArousal      SEMANTIC -0.06382119 -0.074702299
+                       log_tokens    STYLOMETRY  5.23064816  5.422178341
+                    sent_len_mean    STYLOMETRY 17.39832726 13.832473545
+                      sent_len_sd    STYLOMETRY  8.57398298  5.094528180
+                    word_len_mean    STYLOMETRY  5.79389182  5.445543964
+                         mattr_50    STYLOMETRY  0.87246583  0.894866385
+                  lexical_density    STYLOMETRY  0.63968602  0.633054942
+               function_word_rate    STYLOMETRY  0.21719133  0.245022508
+                     pronoun_rate    STYLOMETRY  0.08165003  0.083861899
+                first_person_rate    STYLOMETRY  0.01203261  0.008989365
+                  noun_verb_ratio    STYLOMETRY  2.59618516  1.728148772
+                    punct_density    STYLOMETRY 20.06388747 24.924383182
+            expressive_punct_rate    STYLOMETRY  0.63692405  0.000000000
+ first_singular_possessive_per100 LEXICAL_PROXY  1.17374305  0.455649490
+         generic_reference_per100 LEXICAL_PROXY  4.50160015  3.228620678
+         discourse_linkers_per100 LEXICAL_PROXY  0.49798312  0.797778400
+  author_mean   mean_delta median_delta    min_delta    max_delta
+  0.016309066  0.007778337  0.000572214 -0.010650765  0.043682537
+  0.171888256  0.011706392  0.000548687 -0.008737420  0.045565074
+  0.030475577 -0.009957357 -0.013195079 -0.017217796  0.003695137
+  0.049286768  0.014095256  0.009290000 -0.002899292  0.041065340
+  0.061586221 -0.006521184 -0.004985388 -0.014807131  0.000349632
+ -0.001758112  0.002127173  0.003093279 -0.005970258  0.011290009
+ -0.024842063  0.004696318  0.004350152 -0.002312620  0.013031354
+  0.166450774  0.004493787  0.001865887 -0.012622033  0.030482618
+  0.045509682  0.002163848  0.002615689 -0.014479117  0.016915930
+ -0.078319257 -0.003358961  0.001890181 -0.022855367  0.011674542
+  0.024071181  0.031045416  0.030151316  0.023123812  0.037231888
+  0.183567336  0.020853800  0.013749222  0.007631822  0.041785390
+ -0.015407557  0.010970942  0.013644253 -0.002338752  0.021195959
+ -0.001521185  0.020714618  0.021886994  0.008153375  0.039386185
+  0.135887517  0.016529510  0.009949318  0.001315758  0.037670599
+  0.000478676  0.000982953 -0.001215571 -0.009039096  0.015953867
+  0.046889882  0.003870178  0.007519258 -0.015956674  0.009478256
+ -0.040071723  0.004667282  0.005544904 -0.008155219  0.023662521
+  0.160330942 -0.001444897 -0.002790361 -0.026864649  0.018427553
+ -0.031371730  0.003267257  0.001446280 -0.008273845  0.019177427
+  0.175155168  0.035037285  0.032927346  0.022400609  0.052242216
+ -0.117465098  0.026078944  0.029269262  0.016239146  0.035065048
+  0.063827173 -0.001766415 -0.003241621 -0.006636875  0.008960550
+  0.017184761  0.003430280 -0.000531799 -0.010763798  0.025786922
+  0.052703065  0.015807407  0.019047660  0.000149927  0.028324742
+  0.218520104  0.020379498  0.018940318  0.005257162  0.039434501
+ -0.001567165 -0.012688678 -0.013291816 -0.025552193  0.001818593
+  0.043556519  0.001031495 -0.000823282 -0.009579282  0.013847561
+  0.273411174 -0.019231942 -0.023007346 -0.030316387  0.004208345
+  0.218809276 -0.007672529 -0.007983030 -0.018838273  0.004367291
+  0.248579824 -0.006417124 -0.001541093 -0.034725159  0.008838258
+ -0.038706595  0.006400907  0.005577735 -0.004925213  0.015911952
+  0.119803142 -0.048072716 -0.051008549 -0.066302930 -0.020071226
+ -0.150371598  0.045161594  0.049124029  0.013672425  0.057736621
+  0.305316606 -0.031151263 -0.033503143 -0.049368733 -0.000913563
+ -0.045574350  0.025219203  0.022635605  0.010243588  0.044979212
+  0.027491462 -0.006784722 -0.004248511 -0.022763233  0.000783635
+  0.023285880 -0.003455476 -0.004990560 -0.016519078  0.010863422
+  0.022634599  0.001710921 -0.000974362 -0.004281478  0.010840758
+ -0.137540163  0.005825026  0.002592045 -0.005651818  0.018126148
+ -0.021469591  0.002301993  0.001520214 -0.009507605  0.016504712
+  0.103754099 -0.004630327 -0.006429396 -0.020644550  0.015451327
+ -0.001644130 -0.025139404 -0.020741600 -0.055280095 -0.012351023
+ -0.068516249  0.005069938  0.004149835 -0.003222570  0.017980321
+  0.145530497 -0.018400231 -0.020780961 -0.029183370  0.001829194
+ -0.063232445  0.011469854  0.012845272  0.002468468  0.020780578
+  5.493560307  0.071381966  0.022269337 -0.050858417  0.244894797
+ 13.553276574 -0.279196971 -0.655228758 -2.431578947  3.216666667
+  5.407438258  0.312910078  0.651241923 -2.306537506  1.628816655
+  5.261917563 -0.183626401 -0.156452247 -0.382126399  0.010817373
+  0.915017893  0.020151508  0.018086250 -0.011247564  0.052770216
+  0.624610243 -0.008444698  0.003473582 -0.065717577  0.014035088
+  0.259822522  0.014800014  0.013949068 -0.008787983  0.037295082
+  0.083176553 -0.000685347 -0.000376030 -0.023565574  0.018241766
+  0.019260466  0.010271100  0.007437809  0.000671432  0.024637920
+  1.281038646 -0.447110126 -0.465178571 -0.707317073 -0.215265355
+ 25.318690847  0.394307665  0.796277632 -1.666666667  2.058654399
+  0.063613232  0.063613232  0.000000000  0.000000000  0.381679389
+  1.986765013  1.531115523  1.184887373  0.400613379  3.678406847
+  2.062677812 -1.165942865 -1.190172658 -2.817590462  0.325857773
+  0.279398859 -0.518379540 -0.628451032 -0.938967136  0.296729478
+ n_author_higher n_equal n_author_lower  std_delta
+               3       0              3  0.5711976
+               3       0              3  0.7128600
+               1       0              5 -1.3580096
+               4       0              2  1.0287637
+               1       0              5 -1.0964440
+               4       0              2  0.2949973
+               4       0              2  0.8135260
+               3       0              3  0.4622711
+               3       0              3  0.2753853
+               4       0              2 -0.4372624
+               6       0              0  1.8274277
+               6       0              0  1.3881107
+               5       0              1  1.2910159
+               6       0              0  1.5269130
+               6       0              0  1.2372055
+               3       0              3  0.2113930
+               5       0              1  0.5982308
+               4       0              2  0.5552993
+               3       0              3 -0.1768646
+               3       0              3  0.4159161
+               6       0              0  1.7196894
+               6       0              0  1.6031234
+               1       0              5 -0.4645957
+               3       0              3  0.3718432
+               6       0              0  1.6420556
+               6       0              0  1.4973970
+               1       0              5 -1.4092731
+               3       0              3  0.1543879
+               1       0              5 -1.5601703
+               1       0              5 -1.1534886
+               3       0              3 -0.7289752
+               5       0              1  1.0611545
+               0       0              6 -1.8034219
+               6       0              0  1.7914018
+               0       0              6 -1.6650799
+               6       0              0  1.5685955
+               2       0              4 -0.9765383
+               3       0              3 -0.4436027
+               3       0              3  0.3308847
+               5       0              1  0.7673165
+               4       0              2  0.3922313
+               2       0              4 -0.5179574
+               0       0              6 -1.6182356
+               4       0              2  0.8301143
+               1       0              5 -1.2160020
+               6       0              0  1.6114751
+               3       0              3  0.8493658
+               2       0              4 -0.2065652
+               4       0              2  0.2757505
+               1       0              5 -0.9036289
+               4       0              2  0.9622784
+               4       0              2 -0.3392069
+               4       0              2  0.6515193
+               3       0              3 -0.0582919
+               6       0              0  1.1764046
+               0       0              6 -1.5422556
+               4       0              2  0.3519482
+               1       5              0  0.5773503
+               6       0              0  1.3637525
+               1       0              5 -1.3208082
+               1       0              5 -1.2835623
+
+No respondent-level inference, no relation to survey ratings tested.
+R version 4.6.2 (2026-10-29)
+Platform: aarch64-apple-darwin23
+Running under: macOS Tahoe 26.3
+
+Matrix products: default
+BLAS:   /System/Library/Frameworks/Accelerate.framework/Versions/A/Frameworks/vecLib.framework/Versions/A/libBLAS.dylib 
+LAPACK: /Library/Frameworks/R.framework/Versions/4.6/Resources/lib/libRlapack.dylib;  LAPACK version 3.12.1
+
+locale:
+[1] en_US.UTF-8/en_US.UTF-8/en_US.UTF-8/C/en_US.UTF-8/en_US.UTF-8
+
+time zone: Europe/Moscow
+tzcode source: internal
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+ [1] Matrix_1.7-6        float_0.3-4         jsonlite_2.0.0     
+ [4] crayon_1.5.3        dplyr_1.2.1         compiler_4.6.2     
+ [7] stopwords_2.3       tidyselect_1.2.1    Rcpp_1.1.2         
+[10] rsvd_2.0.0          parallel_4.6.2      RhpcBLASctl_0.23-42
+[13] readxl_1.6.0        lattice_0.23-1      udpipe_0.8.16      
+[16] R6_2.6.1            generics_0.1.4      kit_0.0.21         
+[19] iterators_1.0.14    tibble_3.3.1        text2map_0.4.0     
+[22] pillar_1.11.1       rlang_1.3.0         fastmatch_1.1-8    
+[25] stringi_1.8.9       lgr_0.5.2           doParallel_1.0.17  
+[28] mlapi_0.1.1         cli_3.6.6           magrittr_2.0.5     
+[31] text2vec_0.6.6      digest_0.6.39       foreach_1.5.2      
+[34] grid_4.6.2          permute_0.10-0      lifecycle_1.0.5    
+[37] quanteda_4.5.1      word2vec_0.4.1      vctrs_0.7.3        
+[40] rsparse_0.5.3       glue_1.8.1          data.table_1.18.6.1
+[43] cellranger_1.1.0    codetools_0.2-20    tools_4.6.2        
+[46] pkgconfig_2.0.3    

@@ -1,0 +1,142 @@
+STUDY B: BASIC VS AUTHOR PROMPTS — READER PERCEPTION
+Input MD5: ae74ea32b695c2769b833f9da06af857
+Sample: consent and attention check pass; no age exclusions (same as steps 02 and 03).
+Participants: 303
+AI labeled profiles: 606
+Unique AI labeled stimuli: 6
+Each respondent rated one BASIC and one AUTHOR AI text under the same displayed label.
+BASIC / AUTHOR series RP01, RP05 and RP06 are balanced across forms; equal form weights.
+Difference: AUTHOR minus BASIC, percentage points. Positive agreement: yes or rather yes.
+CI and p: Welch-Satterthwaite contrast of six form-specific mean paired differences.
+BH adjustment over the four primary endpoints only.
+Inference is conditional on the six fixed stimuli and implemented participant groups.
+Different texts were evaluated, not matched RP series within each respondent; order is not fully counterbalanced.
+No independent generalization over generated texts; no equivalence claim if q is not significant.
+
+PRIMARY PAIRED PROMPT CONTRASTS
+            endpoint basic_pct author_pct difference_pp lower_95_pp upper_95_pp
+      agree_positive   87.5620    89.2174       1.65540   -3.030403     6.34120
+ perceived_invention   22.7492    19.3700      -3.37915   -8.962727     2.20443
+            rely_yes   62.5245    67.7943       5.26980   -0.483744    11.02333
+           share_yes   70.4811    71.5672       1.08608   -4.202240     6.37440
+   se_pp      df        p        q
+ 2.37825 231.251 0.487091 0.649455
+ 2.83650 279.998 0.234542 0.469084
+ 2.92323 288.693 0.072473 0.289892
+ 2.68683 287.996 0.686349 0.686349
+
+DESCRIPTIVE PROMPT DIFFERENCES BY DISPLAYED LABEL (NO INTERACTION TEST)
+ presented_label            endpoint n_participants basic_pct author_pct
+              AI      agree_positive            155   84.5525    85.1559
+              AI perceived_invention            155   23.9065    23.2026
+              AI            rely_yes            155   56.7496    63.9015
+              AI           share_yes            155   64.5676    62.6445
+           HUMAN      agree_positive            148   90.5714    93.2789
+           HUMAN perceived_invention            148   21.5918    15.5374
+           HUMAN            rely_yes            148   68.2993    71.6871
+           HUMAN           share_yes            148   76.3946    80.4898
+ difference_pp
+      0.603318
+     -0.703871
+      7.151835
+     -1.923077
+      2.707483
+     -6.054422
+      3.387755
+      4.095238
+
+DESCRIPTIVE PROMPT DIFFERENCES BY FORM
+ form n_participants presented_label basic_stimulus author_stimulus basic_position
+    A             52              AI         RP06-B          RP05-A              4
+    A             52              AI         RP06-B          RP05-A              4
+    A             52              AI         RP06-B          RP05-A              4
+    A             52              AI         RP06-B          RP05-A              4
+    B             49           HUMAN         RP06-B          RP05-A              4
+    B             49           HUMAN         RP06-B          RP05-A              4
+    B             49           HUMAN         RP06-B          RP05-A              4
+    B             49           HUMAN         RP06-B          RP05-A              4
+    C             52              AI         RP01-B          RP06-A              6
+    C             52              AI         RP01-B          RP06-A              6
+    C             52              AI         RP01-B          RP06-A              6
+    C             52              AI         RP01-B          RP06-A              6
+    D             50           HUMAN         RP01-B          RP06-A              6
+    D             50           HUMAN         RP01-B          RP06-A              6
+    D             50           HUMAN         RP01-B          RP06-A              6
+    D             50           HUMAN         RP01-B          RP06-A              6
+    E             51              AI         RP05-B          RP01-A              3
+    E             51              AI         RP05-B          RP01-A              3
+    E             51              AI         RP05-B          RP01-A              3
+    E             51              AI         RP05-B          RP01-A              3
+    F             49           HUMAN         RP05-B          RP01-A              3
+    F             49           HUMAN         RP05-B          RP01-A              3
+    F             49           HUMAN         RP05-B          RP01-A              3
+    F             49           HUMAN         RP05-B          RP01-A              3
+ author_position            endpoint basic_pct author_pct difference_pp
+               6      agree_positive   84.6154    82.6923      -1.92308
+               6 perceived_invention   21.1538    21.1538       0.00000
+               6            rely_yes   48.0769    61.5385      13.46154
+               6           share_yes   51.9231    50.0000      -1.92308
+               6      agree_positive   89.7959    93.8776       4.08163
+               6 perceived_invention   20.4082    18.3673      -2.04082
+               6            rely_yes   71.4286    79.5918       8.16327
+               6           share_yes   71.4286    89.7959      18.36735
+               3      agree_positive   78.8462    88.4615       9.61538
+               3 perceived_invention   21.1538    28.8462       7.69231
+               3            rely_yes   69.2308    61.5385      -7.69231
+               3           share_yes   69.2308    65.3846      -3.84615
+               3      agree_positive   86.0000    88.0000       2.00000
+               3 perceived_invention   26.0000    16.0000     -10.00000
+               3            rely_yes   60.0000    62.0000       2.00000
+               3           share_yes   70.0000    68.0000      -2.00000
+               5      agree_positive   90.1961    84.3137      -5.88235
+               5 perceived_invention   29.4118    19.6078      -9.80392
+               5            rely_yes   52.9412    68.6275      15.68627
+               5           share_yes   72.5490    72.5490       0.00000
+               5      agree_positive   95.9184    97.9592       2.04082
+               5 perceived_invention   18.3673    12.2449      -6.12245
+               5            rely_yes   73.4694    73.4694       0.00000
+               5           share_yes   87.7551    83.6735      -4.08163
+
+FULL AGREEMENT RESPONSE DISTRIBUTION (RAW COUNTS)
+ prompt_variant        answer   n denominator   percent
+          BASIC            Да 110         303 36.303630
+          BASIC     Скорее да 155         303 51.155116
+          BASIC Мне все равно  11         303  3.630363
+          BASIC    Скорее нет  23         303  7.590759
+          BASIC           Нет   4         303  1.320132
+         AUTHOR            Да 131         303 43.234323
+         AUTHOR     Скорее да 139         303 45.874587
+         AUTHOR Мне все равно  17         303  5.610561
+         AUTHOR    Скорее нет  14         303  4.620462
+         AUTHOR           Нет   2         303  0.660066
+
+UNLABELED AI TEXTS: DESCRIPTIVE DETECTION BY STIMULUS ONLY
+ stimulus_id prompt_variant   n n_judged_AI pct_judged_AI mean_confidence
+      RP02-A         AUTHOR 100          48       48.0000         4.97000
+      RP03-A         AUTHOR 102          40       39.2157         4.83333
+      RP04-B          BASIC 101          46       45.5446         5.03960
+One BASIC and two AUTHOR stimuli, different series and groups; no independent prompt-effect test.
+Objective linguistic characteristics require the fixed stimulus texts, not survey responses.
+
+R version 4.6.2 (2026-10-29)
+Platform: aarch64-apple-darwin23
+Running under: macOS Tahoe 26.3
+
+Matrix products: default
+BLAS:   /System/Library/Frameworks/Accelerate.framework/Versions/A/Frameworks/vecLib.framework/Versions/A/libBLAS.dylib 
+LAPACK: /Library/Frameworks/R.framework/Versions/4.6/Resources/lib/libRlapack.dylib;  LAPACK version 3.12.1
+
+locale:
+[1] en_US.UTF-8/en_US.UTF-8/en_US.UTF-8/C/en_US.UTF-8/en_US.UTF-8
+
+time zone: Europe/Moscow
+tzcode source: internal
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+ [1] compiler_4.6.2   magrittr_2.0.5   cli_3.6.6        tools_4.6.2     
+ [5] pillar_1.11.1    glue_1.8.1       tibble_3.3.1     cellranger_1.1.0
+ [9] vctrs_0.7.3      readxl_1.6.0     lifecycle_1.0.5  pkgconfig_2.0.3 
+[13] rlang_1.3.0     

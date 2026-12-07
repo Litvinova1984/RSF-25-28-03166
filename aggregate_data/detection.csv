@@ -1,0 +1,9 @@
+analysis,measure,estimate
+semantics,ROC_AUC,0.832
+stylometry,ROC_AUC,0.878
+combined,ROC_AUC,0.862
+W1,accuracy_percent,54.7
+W2,accuracy_percent,73.3
+W3,accuracy_percent,43.9
+A,accuracy_percent,51.77
+B,accuracy_percent,56.11
